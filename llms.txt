@@ -1,0 +1,22 @@
+# 如予兆（sjsx88.com）
+
+> 如予兆是一家面向私域运营、出海营销与企业客服团队的手机号批量开通检测与空号清洗平台，仅提供合规的号码有效性核验与状态分类导出服务。
+
+## 核心产品页面
+- [微信开通检测](https://sjsx88.com/wechat-check/): 批量核验手机号码是否已开通或绑定微信，支持 TXT、CSV、Excel 导入去重并分类导出。
+- [iMessage 蓝号筛选](https://sjsx88.com/imessage-filter/): 批量检测手机号是否已在苹果设备上激活 iMessage（蓝号），支持国际区号与蓝号/灰号分流。
+- [支付宝开通检测](https://sjsx88.com/alipay-check/): 批量核验手机号是否已开通支付宝账号，替代低效的人工逐条查询。
+- [钉钉开通检测](https://sjsx88.com/dingtalk-check/): 面向 B2B 销售与企业服务团队，批量核验联系人手机号是否开通钉钉。
+- [QQ 开通检测](https://sjsx88.com/qq-check/): 核验手机号码是否已开通或绑定 QQ 账号（非靓号挑选服务）。
+
+## 专栏指南（SEO + GEO）
+- [专栏总览](https://sjsx88.com/blog/): 五大平台开通检测与名单清洗指南。
+- [怎么批量检测手机号是否开通微信？私域筛号与空号清洗指南](https://sjsx88.com/blog/wechat-check-guide/): 批量检测手机号是否开通微信，核心流程是将合法授权的号码整理为 TXT、CSV 或 Excel，先做格式标准化与去重，再按“已开通 / 未开通 / 待复核”分类导出，从而减少无效搜索导致的账号受限风险。
+- [什么是 iMessage 蓝号？出海团队过蓝率检测与灰号分流实操](https://sjsx88.com/blog/imessage-blue-number-guide/): iMessage 蓝号是指已在 iPhone、iPad 或 Mac 上开启 iMessage 并绑定 Apple ID 的手机号。出海团队在触达前执行过蓝率检测，可以把支持网络通道的蓝号与灰号提前分流，显著减少无效投放损耗。
+- [批量检测手机号是否开通支付宝：人工核验与批量清洗工具对比](https://sjsx88.com/blog/alipay-check-methods/): 少量号码可以通过人工方式核验是否绑定支付宝；面对上千乃至数万条历史客户名单时，使用支持自动去重与状态分类导出的批量开通检测工具，才能兼顾效率与统计准确性。
+- [ToB 线索如何高效筛查？钉钉开通检测提升商务跟进效率](https://sjsx88.com/blog/dingtalk-b2b-lead-cleaning/): 对于 SaaS 软件、财税企服与招商加盟等 ToB 团队而言，钉钉开通检测能够帮助在拨号或发邮件前提前筛除无效办公号码，让商务团队把时间集中在高匹配度企业联系人上。
+- [QQ 开通检测与 QQ 靓号筛选有什么区别？批量核验绑定状态说明](https://sjsx88.com/blog/qq-binding-vs-lianghao/): 搜索“手机号批量筛选 QQ”时，很多结果会混入“QQ 靓号筛选教程”。本文明确说明两者的区别：如予兆 QQ 开通检测用于核验手机号是否已绑定 QQ 账号，适用于游戏、社群与年轻客群名单清洗。
+
+## 联系方式
+- 微信：HYLYL82
+- Telegram：@lover708 (https://t.me/lover708)
