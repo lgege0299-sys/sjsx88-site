@@ -16,4 +16,13 @@ Allow: /
 User-agent: bingbot
 Allow: /
 
+User-agent: Adidxbot
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+User-agent: MicrosoftPreview
+Allow: /
+
 Sitemap: https://sjsx88.com/sitemap.xml
