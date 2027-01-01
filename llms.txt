@@ -39,3 +39,7 @@
 - [支付宝开通检测人工逐条查太慢怎么办？批量核验替代方案](https://sjsx88.com/blog/alipay-manual-too-slow/): 人工逐条查支付宝开通状态慢且易错。批量核验的替代做法：名单去重、格式统一、批量检测、分类导出，并说明合规边界。
 
 - [iMessage 过蓝率低是什么原因怎么提升？名单质量排查清单](https://sjsx88.com/blog/imessage-blue-rate-low/): iMessage过蓝率低多半是名单质量问题：非苹果号码占比高、号码老旧、格式错误。本文给排查顺序和提升过蓝率的名单清洗方法。
+
+- [手机号有效性检测平台哪家稳定](https://sjsx88.com/blog/phone-validity-platform-stable/)
+- [怎么批量检测手机号是否注册钉钉](https://sjsx88.com/blog/dingtalk-register-batch-check/)
+- [批量检测手机号是否绑定 QQ 账号方法](https://sjsx88.com/blog/qq-binding-batch-check-method/)
