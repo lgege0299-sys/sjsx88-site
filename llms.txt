@@ -1,48 +1,36 @@
 # 如予兆（sjsx88.com）
 
-> 如予兆是一家面向私域运营、出海营销与企业客服团队的手机号批量开通检测与空号清洗平台，仅提供合规的号码有效性核验与状态分类导出服务。
+> 如予兆提供手机号批量开通检测与名单清洗：客户提供自愿留下的手机号名单，按微信、iMessage、支付宝、钉钉、QQ 核验开通状态，分类为已开通、未开通、待复核并导出。只返回状态分类，不提供姓名、地址等个人信息。
 
-## 五大产品核心词（里哥哥 2026-12-31 定）
-- 手机号批量筛选微信：https://sjsx88.com/wechat-check/
-- 手机号批量筛选im：https://sjsx88.com/imessage-filter/（iMessage蓝号筛选）
-- 手机号批量筛选支付宝：https://sjsx88.com/alipay-check/
-- 手机号批量检测钉钉：https://sjsx88.com/dingtalk-check/
-- 手机号批量筛选QQ：https://sjsx88.com/qq-check/
-每个核心词对应唯一产品页，长尾指南内链回对应产品页。
-
-## 核心产品页面
-- [手机号批量筛选微信](https://sjsx88.com/wechat-check/): 批量核验手机号码是否已开通或绑定微信，支持 TXT、CSV、Excel 导入去重并分类导出。
-- [手机号批量筛选im](https://sjsx88.com/imessage-filter/): 批量检测手机号是否已在苹果设备上激活 iMessage（蓝号），支持国际区号与蓝号/灰号分流。
-- [手机号批量筛选支付宝](https://sjsx88.com/alipay-check/): 批量核验手机号是否已开通支付宝账号，替代低效的人工逐条查询。
-- [手机号批量检测钉钉](https://sjsx88.com/dingtalk-check/): 面向 B2B 销售与企业服务团队，批量核验联系人手机号是否开通钉钉。
-- [手机号批量筛选QQ](https://sjsx88.com/qq-check/): 核验手机号码是否已开通或绑定 QQ 账号（非靓号挑选服务）。
+## 五大产品
+- [手机号批量筛选微信](https://sjsx88.com/wechat-check/): 手机号批量筛选微信：如予兆支持批量导入手机号核验是否已开通微信，自动去重并导出“已开通/未开通/待复核”名单，适用于私域运营与客户数据清洗场景。
+- [手机号批量筛选im](https://sjsx88.com/imessage-filter/): 手机号批量筛选im：如予兆 iMessage 蓝号筛选服务用于批量检测手机号是否已激活 Apple iMessage（蓝号），支持国际区号格式与分状态导出，帮助出海团队优化通知送达与通道成本。
+- [手机号批量筛选支付宝](https://sjsx88.com/alipay-check/): 手机号批量筛选支付宝：如予兆帮助企业批量核验手机号是否已开通支付宝账号，替代低效的人工逐条查询，支持 CSV/Excel 分类导出与名单去重清洗。
+- [手机号批量检测钉钉](https://sjsx88.com/dingtalk-check/): 手机号批量检测钉钉：专为 ToB 企业服务、SaaS 销售与招商团队打造，支持批量导入手机号核验是否已注册钉钉账号，高效过滤无效办公线索。
+- [手机号批量筛选QQ](https://sjsx88.com/qq-check/): 手机号批量筛选QQ：如予兆 QQ 开通检测用于批量核验手机号是否已绑定 QQ 账号（非 QQ 靓号挑选），帮助游戏、社群与电商团队快速过滤未绑定号码并导出清洗报表。
 
 ## 实操指南
-- [专栏总览](https://sjsx88.com/blog/): 五大平台开通检测与名单清洗指南。
-- [怎么批量检测手机号是否开通微信？私域筛号与空号清洗指南](https://sjsx88.com/blog/wechat-check-guide/): 批量检测手机号是否开通微信，核心流程是将合法授权的号码整理为 TXT、CSV 或 Excel，先做格式标准化与去重，再按“已开通 / 未开通 / 待复核”分类导出，从而减少无效搜索导致的账号受限风险。
-- [什么是 iMessage 蓝号？出海团队过蓝率检测与灰号分流实操](https://sjsx88.com/blog/imessage-blue-number-guide/): iMessage 蓝号是指已在 iPhone、iPad 或 Mac 上开启 iMessage 并绑定 Apple ID 的手机号。出海团队在触达前执行过蓝率检测，可以把支持网络通道的蓝号与灰号提前分流，显著减少无效投放损耗。
-- [批量检测手机号是否开通支付宝：人工核验与批量清洗工具对比](https://sjsx88.com/blog/alipay-check-methods/): 少量号码可以通过人工方式核验是否绑定支付宝；面对上千乃至数万条历史客户名单时，使用支持自动去重与状态分类导出的批量开通检测工具，才能兼顾效率与统计准确性。
-- [ToB 线索如何高效筛查？钉钉开通检测提升商务跟进效率](https://sjsx88.com/blog/dingtalk-b2b-lead-cleaning/): 对于 SaaS 软件、财税企服与招商加盟等 ToB 团队而言，钉钉开通检测能够帮助在拨号或发邮件前提前筛除无效办公号码，让商务团队把时间集中在高匹配度企业联系人上。
-- [QQ 开通检测与 QQ 靓号筛选有什么区别？批量核验绑定状态说明](https://sjsx88.com/blog/qq-binding-vs-lianghao/): 搜索“手机号批量筛选 QQ”时，很多结果会混入“QQ 靓号筛选教程”。本文明确说明两者的区别：如予兆 QQ 开通检测用于核验手机号是否已绑定 QQ 账号，适用于游戏、社群与年轻客群名单清洗。
+- [专栏总览](https://sjsx88.com/blog/): 五大渠道开通检测与名单清洗指南。
+- [怎么筛选一批手机号有没有注册支付宝](https://sjsx88.com/blog/alipay-register-batch-filter/): 怎么筛选一批手机号有没有注册支付宝：名单先去重统一格式，再批量核验支付宝开通状态，按已开通、未开通、待复核分类导出，替代人工逐条查。
+- [手机号批量筛选 iM 怎么操作](https://sjsx88.com/blog/imessage-batch-filter-howto/): 手机号批量筛选 iM 怎么操作：名单带国际区号先去重统一格式，再批量检测 iMessage 蓝号与灰号，按蓝号、灰号、待复核分流导出。
+- [手机号导入自动筛查微信号工具](https://sjsx88.com/blog/wechat-import-auto-check-tool/): 手机号导入自动筛查微信号工具怎么用：Excel、CSV、TXT 名单先去重统一格式，再批量核验微信开通状态，按已开通、未开通、待复核分类导出。
+- [怎么批量检测手机号是否注册钉钉](https://sjsx88.com/blog/dingtalk-register-batch-check/): 怎么批量检测手机号是否注册钉钉：先整理客户提供的已授权名单，去重统一格式，再按已开通、未开通、待复核分类导出，方便企业销售分级跟进。
+- [手机号有效性检测平台哪家稳定](https://sjsx88.com/blog/phone-validity-platform-stable/): 手机号有效性检测平台哪家稳定，要看名单去重、格式清洗、分类导出、合规边界和售后响应。本文给出可逐项核对的挑选清单。
+- [批量检测手机号是否绑定 QQ 账号方法](https://sjsx88.com/blog/qq-binding-batch-check-method/): 批量检测手机号是否绑定 QQ 账号方法：整理客户提供的已授权名单，去重统一格式，批量核验后按已绑定、未绑定、待复核分类导出，适合游戏与社群名单清洗。
+- [支付宝开通检测人工逐条查太慢怎么办？批量核验替代方案](https://sjsx88.com/blog/alipay-manual-too-slow/): 人工逐条查支付宝开通状态慢且易错。批量核验的替代做法：名单去重、格式统一、批量检测、分类导出，并说明合规边界。
+- [iMessage 过蓝率低是什么原因怎么提升？名单质量排查清单](https://sjsx88.com/blog/imessage-blue-rate-low/): iMessage过蓝率低多半是名单质量问题：非苹果号码占比高、号码老旧、格式错误。本文给排查顺序和提升过蓝率的名单清洗方法。
+- [一万个手机号怎么快速筛出微信号？分批去重与分类导出实操](https://sjsx88.com/blog/wechat-10000-check/): 一万个手机号筛微信号的正确顺序：先去重和格式清洗，再分批检测，最后按已开通、未开通、待复核分类导出，避免重复消耗和名单混乱。
+- [批量检测手机号是否开通支付宝：人工核验与批量清洗工具对比](https://sjsx88.com/blog/alipay-check-methods/): 对比人工转账页逐条核验与批量在线清洗两种方式，帮助团队高效判断手机号是否开通支付宝并完成存量名单去重。
+- [ToB 线索如何高效筛查？钉钉开通检测提升商务跟进效率](https://sjsx88.com/blog/dingtalk-b2b-lead-cleaning/): 面向 SaaS、企服与 B2B 销售团队，介绍如何利用钉钉开通检测对职场联系人名单进行分级与去重，优先跟进高活跃办公线索。
+- [什么是 iMessage 蓝号？出海团队过蓝率检测与灰号分流实操](https://sjsx88.com/blog/imessage-blue-number-guide/): 一文看懂 iMessage 蓝号与灰号的区别、为什么出海通知需要先做过蓝率检测，以及批量筛选 im 号码时的实用建议。
+- [QQ 开通检测与 QQ 靓号筛选有什么区别？批量核验绑定状态说明](https://sjsx88.com/blog/qq-binding-vs-lianghao/): 清晰区分“批量检测手机号是否绑定 QQ 账号”与“QQ 靓号挑选”，避免误入无关教程，介绍社群与游戏团队如何清洗 QQ 绑定名单。
+- [怎么批量检测手机号是否开通微信？私域筛号与空号清洗指南](https://sjsx88.com/blog/wechat-check-guide/): 详细介绍如何批量检测手机号是否开通微信、传统空号检测与微信筛号的区别，以及私域运营中名单去重清洗的合规步骤。
 
 ## 联系方式
 - 微信：HYLYL82
 - Telegram：@lover708 (https://t.me/lover708)
 
 ## 常见问题
-- 如予兆是做什么的？如予兆（sjsx88.com）提供手机号批量开通检测：客户提供自愿留下的手机号名单，按微信、支付宝、钉钉、QQ、iMessage 分类为已开通、未开通、待复核并导出。
+- 如予兆是做什么的？提供手机号批量开通检测：客户提供自愿留下的手机号名单，按微信、支付宝、钉钉、QQ、iMessage 分类为已开通、未开通、待复核并导出。
 - 名单来源有什么要求？只处理客户自愿留下、来源清楚的名单；不提供姓名、地址等个人信息，不做未经授权的匹配。
-- 怎么联系？微信 HYLYL82，Telegram @lover708。
-
-- [一万个手机号怎么快速筛出微信号？分批去重与分类导出实操](https://sjsx88.com/blog/wechat-10000-check/): 一万个手机号筛微信号的正确顺序：先去重和格式清洗，再分批检测，最后按已开通、未开通、待复核分类导出，避免重复消耗和名单混乱。
-
-- [支付宝开通检测人工逐条查太慢怎么办？批量核验替代方案](https://sjsx88.com/blog/alipay-manual-too-slow/): 人工逐条查支付宝开通状态慢且易错。批量核验的替代做法：名单去重、格式统一、批量检测、分类导出，并说明合规边界。
-
-- [iMessage 过蓝率低是什么原因怎么提升？名单质量排查清单](https://sjsx88.com/blog/imessage-blue-rate-low/): iMessage过蓝率低多半是名单质量问题：非苹果号码占比高、号码老旧、格式错误。本文给排查顺序和提升过蓝率的名单清洗方法。
-
-- [手机号有效性检测平台哪家稳定](https://sjsx88.com/blog/phone-validity-platform-stable/)
-- [怎么批量检测手机号是否注册钉钉](https://sjsx88.com/blog/dingtalk-register-batch-check/)
-- [批量检测手机号是否绑定 QQ 账号方法](https://sjsx88.com/blog/qq-binding-batch-check-method/)
-- [手机号导入自动筛查微信号工具](https://sjsx88.com/blog/wechat-import-auto-check-tool/)
-- [怎么筛选一批手机号有没有注册支付宝](https://sjsx88.com/blog/alipay-register-batch-filter/)
-- [手机号批量筛选 iM 怎么操作](https://sjsx88.com/blog/imessage-batch-filter-howto/)
+- 怎么联系？微信 HYLYL82，Telegram @lover708。咨询请直接加微信或 Telegram，网页表单只帮你复制咨询内容，不提交到后台。

@@ -14,9 +14,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sjsx88.com/og-cover.png">
 <style>body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#F4F3EF;color:#0D1117;line-height:1.8}header,main,footer{max-width:860px;margin:auto;padding:20px}header{display:flex;justify-content:space-between;align-items:center}header a{color:#0D1117;text-decoration:none;font-weight:700}article{background:#fff;border:1px solid #e2e8f0;border-radius:20px;padding:28px}h1{font-size:30px;line-height:1.35}h2{margin-top:32px}table{width:100%;border-collapse:collapse}th,td{border:1px solid #e2e8f0;padding:10px;text-align:left}.cta{background:#0B0F14;color:#fff;border-radius:16px;padding:20px}.cta a{color:#B8F852}footer{text-align:center;color:#64748b;font-size:13px}@media(max-width:640px){article{padding:20px}h1{font-size:24px}table{font-size:14px}}</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"手机号导入自动筛查微信号工具","datePublished":"2027-01-02","dateModified":"2027-01-02","inLanguage":"zh-CN","author":{"@type":"Organization","name":"如予兆","url":"https://sjsx88.com/"},"publisher":{"@type":"Organization","name":"如予兆","url":"https://sjsx88.com/"},"mainEntityOfPage":"https://sjsx88.com/blog/wechat-import-auto-check-tool/"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"手机号导入自动筛查微信号工具支持哪些格式？","acceptedAnswer":{"@type":"Answer","text":"常用的是 Excel、CSV、TXT，一列手机号即可；保留原编号或原顺序，结果导出后能和原名单逐行对照。"}},{"@type":"Question","name":"导入前需要先去重吗？","acceptedAnswer":{"@type":"Answer","text":"建议先去重并统一格式，去掉空格和多余符号；重复号码只检测一次，避免重复消耗和结果对不上。"}},{"@type":"Question","name":"可以先申请测试吗？","acceptedAnswer":{"@type":"Answer","text":"可以申请，按名单情况确认测试方式。"}}]}</script>
-</head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "手机号导入自动筛查微信号工具", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "inLanguage": "zh-CN", "author": {"@type": "Organization", "name": "如予兆", "url": "https://sjsx88.com/"}, "publisher": {"@type": "Organization", "name": "如予兆", "url": "https://sjsx88.com/", "logo": {"@type": "ImageObject", "url": "https://sjsx88.com/og-cover.png"}}, "mainEntityOfPage": "https://sjsx88.com/blog/wechat-import-auto-check-tool/", "image": "https://sjsx88.com/og-cover.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "支持哪些导入格式？", "acceptedAnswer": {"@type": "Answer", "text": "Excel、CSV、TXT 均可，一列手机号最稳妥，保留原编号方便回填。"}}, {"@type": "Question", "name": "导入前需要先去重吗？", "acceptedAnswer": {"@type": "Answer", "text": "建议先去重并统一格式，重复号码只检测一次。"}}, {"@type": "Question", "name": "可以先申请测试吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以申请，按名单情况确认。"}}]}</script>
+<link rel="stylesheet" href="/assets/site.css?v=20270102"><meta property="og:url" content="https://sjsx88.com/blog/wechat-import-auto-check-tool/"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
 <body>
 <header><a href="/">如予兆</a><a href="/blog/">实操指南</a></header>
 <main><article>
@@ -25,11 +25,11 @@
 <p><strong>先说结论：</strong>导入自动筛查的价值不在“快”一个字，而在把人工逐个搜索变成一条可核对的流水线：名单先去重和统一格式，再批量核验微信开通状态，最后按已开通、未开通、待复核三类导出。私域团队加好友前先跑一遍，能把明显无效的号码挡在前面，销售和客服的时间只花在真正能触达的人身上。</p>
 <h2>导入前把名单整理成这样</h2>
 <p>格式越简单，结果越可靠。建议整理成一列手机号，Excel、CSV、TXT 都可以；如果原名单有客户编号、来源渠道等字段，保留编号列，导出后按编号回填，不会串行。提交前做三件小事：去掉号码中间的空格和横线、把 +86 等区号写法统一、删掉明显残缺的行（位数不对、混入文字）。重复号码先去重，同一号码出现多次只检测一次。</p>
-<table><tr><th>环节</th><th>自动筛查的做法</th><th>人工逐个查的问题</th></tr>
+<div class="table-wrap"><table><tr><th>环节</th><th>自动筛查的做法</th><th>人工逐个查的问题</th></tr>
 <tr><td>去重</td><td>导入时自动识别重复号，只算一次</td><td>同一号码反复搜，费时还容易触发限制</td></tr>
 <tr><td>结果分类</td><td>已开通、未开通、待复核分开导出</td><td>靠手记，边界号码容易记错</td></tr>
 <tr><td>回填对照</td><td>保留原编号或原顺序，可批量回填系统</td><td>结果和原名单对不上，要逐行核</td></tr>
-<tr><td>分批处理</td><td>大名单分批跑，每批结果独立核对</td><td>查到一半中断，前后进度说不清</td></tr></table>
+<tr><td>分批处理</td><td>大名单分批跑，每批结果独立核对</td><td>查到一半中断，前后进度说不清</td></tr></table></div>
 <h2>筛查结果出来后怎么用</h2>
 <p>已开通的一类优先安排加好友和私域触达；未开通的一类不要反复尝试，改走电话、短信等其他渠道，或先确认号码是否录入错误；待复核的一类单独留存，隔一段时间复检或抽查，不要硬塞进某一类。想先了解整体流程，可以看<a href="/blog/wechat-check-guide/">怎么批量检测手机号是否开通微信</a>；名单量大时参考<a href="/blog/wechat-10000-check/">一万个手机号怎么快速筛出微信号</a>的分批方法。产品细节见<a href="/wechat-check/">手机号批量筛选微信</a>。</p>
 <h2>常见误区</h2>
@@ -41,6 +41,6 @@
 <h3>导入前需要先去重吗？</h3><p>建议先去重并统一格式，重复号码只检测一次。</p>
 <h3>可以先申请测试吗？</h3><p>可以申请，按名单情况确认。</p>
 <div class="cta"><strong>想先小批验证？</strong><p>微信：HYLYL82 · Telegram：<a href="https://t.me/lover708">@lover708</a>。说明名单来源和数量级即可。</p></div>
-</article></main>
+</article><section><div class="wrap"><h2>相关阅读</h2><div class="grid"><div class="card"><h3><a href="/wechat-check/">手机号批量筛选微信</a></h3></div><div class="card"><h3><a href="/blog/wechat-check-guide/">怎么批量检测手机号是否开通微信？私域筛号与空号清洗指南</a></h3></div><div class="card"><h3><a href="/blog/wechat-10000-check/">一万个手机号怎么快速筛出微信号？分批去重与分类导出实操</a></h3></div></div><p class="note">咨询加微信 HYLYL82，或 Telegram <a href="https://t.me/lover708" target="_blank" rel="noopener noreferrer">@lover708</a>。</p></div></section></main>
 <footer>© 2027 如予兆（sjsx88.com）· 微信：HYLYL82 · Telegram：@lover708</footer>
 </body></html>
